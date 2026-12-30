@@ -13,7 +13,7 @@
 	"dependencies": {
 		"@reduxjs/toolkit": "^2.8.2",
 		"@tailwindcss/vite": "^4.1.8",
-		"firebase": "^11.8.1",
+		"firebase": "^13.5.1",
 		"firestore": "^1.1.6",
 		"lucide-react": "^0.511.0",
 		"react": "^19.1.0",
